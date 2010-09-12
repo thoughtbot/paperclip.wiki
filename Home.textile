@@ -13,7 +13,7 @@ h1. Links
 * Submit bugs/patches at "GitHub Issues":http://github.com/thoughtbot/paperclip/issues
 * Ask questions at "Google Group":http://groups.google.com/group/paperclip-plugin (mailing list)
 * "Project Home Page":http://thoughtbot.com/projects/paperclip
-* Official "RDoc":http://dev.thoughtbot.com/paperclip/ and "RDoc":http://rdoc.info/projects/thoughtbot/paperclip by rdoc.info
+* Official "RDoc":http://rdoc.info/projects/thoughtbot/paperclip by rdoc.info
 
 h1. Screencasts
 
