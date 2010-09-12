@@ -8,6 +8,7 @@ What follows is a collection of blog posts, tutorials, and other helpful links a
 * "Collecting all attachments using Paperclip":http://almosteffortless.com/2009/01/31/collecting-all-attachments-using-paperclip/
 * "Randomize Filename in Paperclip":http://almosteffortless.com/2009/03/22/randomize-filename-in-paperclip/
 * "Speeding up Paperclip Tests by… a LOT":http://almosteffortless.com/2009/03/12/speeding-up-paperclip-tests-by-a-lot/
+* "For web content you can create":http://websitetips.com/webcontent/" custom written essays":http://www.superiorpapers.com/
 * "Stubbing out S3 calls in Paperclip":http://almosteffortless.com/2009/01/25/stubbing-out-s3-calls-in-paperclip/
 * "Easy Upload via URL with Paperclip":http://almosteffortless.com/2008/12/11/easy-upload-via-url-with-paperclip/
 * "Uploading multiple images with Rails and Paperclip":http://infrastacks.com/?p=57
@@ -15,3 +16,4 @@ What follows is a collection of blog posts, tutorials, and other helpful links a
 * "Uploading multiple images with Rails and Paperclip Rails 2.3.x update":http://www.webyfi.com/?p=222
 * "Using delayed_job to create thumbnails in the background":http://eastblue.org/blag/2009/05/07/delaying-paperclip.html
 * "Shell script for installing ImageMagick on Snow Leopard":http://gist.github.com/224259
+
