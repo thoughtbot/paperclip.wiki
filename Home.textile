@@ -1,1 +1,4 @@
-Welcome to the paperclip wiki!
+Important links for Paperclip:
+* "Project Home Page":http://thoughtbot.com/projects/paperclip
+* "Lighthouse":http://thoughtbot.lighthouseapp.com/projects/8794-paperclip/overview
+* "Google Group":http://groups.google.com/group/paperclip-plugin
