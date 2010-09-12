@@ -19,7 +19,7 @@ h1. Screencasts
 
 * "General Introduction":http://railscasts.com/episodes/134-paperclip
 * "Cropping with Paperclip":http://railscasts.com/episodes/182-cropping-images
-* "Multiple File Uploads":http://www.emersonlackey.com/article/rails-paperclip-multiple-file-uploads
+* "Multiple File Uploads with Paperclip":http://www.emersonlackey.com/article/rails-paperclip-multiple-file-uploads
 
 h1. Model Name Restrictions
 
