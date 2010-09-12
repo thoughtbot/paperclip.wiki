@@ -58,3 +58,21 @@ In your show view:
 <%= image_tag @user.avatar.url(:medium) %>
 <%= image_tag @user.avatar.url(:thumb) %>
 </pre>
+
+h1. Style Geometry Configuration
+
+<pre>
+class User < ActiveRecord::Base
+  has_attached_file :photo,
+                    :styles => {
+                      :small => {
+                        :geometry => '38x38#',
+                        :quality => 40,
+                        :format => 'JPG'
+                      },
+                      :medium => {
+                        :geometry => '92x92#',
+                        :quality => 50
+                      }
+end
+</pre>
