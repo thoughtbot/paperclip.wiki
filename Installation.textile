@@ -1,2 +1,3 @@
 In console, type:
-script/plugin install git://github.com/thoughtbot/paperclip.git
+
+@script/plugin install git://github.com/thoughtbot/paperclip.git@
