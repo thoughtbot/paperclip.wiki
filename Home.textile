@@ -1,4 +1,13 @@
-Important links for Paperclip:
+h2. Using Paperclip
+
+* [[Installation]]
+* [[Interpolations]]
+* [[Mulitple Attachments]]
+* [[Processors]]
+* [[Event Handling]]
+
+h2. Important Links
+
 * "Project Home Page":http://thoughtbot.com/projects/paperclip
 * "Lighthouse":http://thoughtbot.lighthouseapp.com/projects/8794-paperclip/overview
 * "Google Group":http://groups.google.com/group/paperclip-plugin
