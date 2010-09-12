@@ -13,4 +13,4 @@ I've found that sometimes you cannot use the caching such as when you are dealin
 or
 <code>
 <img alt="Foo" src="<%= @user.photos.data.url.split("?")[0] %>" />
-<code>
+</code>
