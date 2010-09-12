@@ -34,7 +34,7 @@ You can (re)generate your thumbnails on mass with Paperclip's rake tasks. Using 
 
 @rake paperclip:refresh:thumbnails CLASS=User@
 
-If you are using the gem required version of paperclip "the rake tasks":http://github.com/thoughtbot/paperclip/tree/master/tasks may not be auto-loaded, but you can copy them into your @lib/tasks@ directory if need.
+If you are using the gem required version of paperclip "the rake tasks":http://github.com/thoughtbot/paperclip/tree/master/tasks may not be auto-loaded, but you can copy them into your @lib/tasks@ directory if needed.
 
 If you need more manual control or have a lot of thumbnails and only want to process a few, you can use @#reprocess!@ like so:
 
