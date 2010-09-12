@@ -14,3 +14,7 @@ h2. Plugin installation
 You can use paperclip as a plugin as well like so:
 
 @script/plugin install git://github.com/thoughtbot/paperclip@
+
+h2. Dependencies
+
+Only "ImageMagick":http://www.imagemagick.org, which you can install quite easily install via apt, yum, or port, or the package manager of your choice.
