@@ -1,5 +1,6 @@
-h1. Using Paperclip
+h1. Paperclip
 
+* [[Usage]]
 * [[Installation]]
 * [[Interpolations]]
 * [[Mulitple Attachments]]
