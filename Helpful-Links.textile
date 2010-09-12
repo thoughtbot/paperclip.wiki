@@ -8,3 +8,4 @@ What follows is a collection of blog posts, tutorials, and other helpful links a
 * "Speeding up Paperclip Tests by… a LOT":http://almosteffortless.com/2009/03/12/speeding-up-paperclip-tests-by-a-lot/
 * "Stubbing out S3 calls in Paperclip":http://almosteffortless.com/2009/01/25/stubbing-out-s3-calls-in-paperclip/
 * "Easy Upload via URL with Paperclip":http://almosteffortless.com/2008/12/11/easy-upload-via-url-with-paperclip/
+* "Uploading multiple images with Rails and Paperclip":http://infrastacks.com/?p=57
