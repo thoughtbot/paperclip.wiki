@@ -2,7 +2,7 @@ h2. Gem installation
 
 This is the recommended approach for using Paperclip. In your config/environment.rb, add:
 
-@config.gem 'paperclip', :lib => 'paperclip', :source => 'http://gemcutter.org'@
+@config.gem 'paperclip', :source => 'http://gemcutter.org'@
 
 Then run:
 
