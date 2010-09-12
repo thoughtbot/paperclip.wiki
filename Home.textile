@@ -14,3 +14,10 @@ h1. Links
 * Ask questions at "Google Group":http://groups.google.com/group/paperclip-plugin
 * "Project Home Page":http://thoughtbot.com/projects/paperclip
 * Oficial "RDoc":http://dev.thoughtbot.com/paperclip/ and "RDoc":http://rdoc.info/projects/thoughtbot/paperclip by rdoc.info
+
+h1. Model Name Restrictions
+
+Paperclip will sometimes take issue with applications that use the following model names:
+
+* "Styles"
+* "Attachments"
