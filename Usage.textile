@@ -20,7 +20,7 @@ class AddAvatarColumnsToUser < ActiveRecord::Migration
   end
 </pre>
 
-You can also use the paperclip generator to generate de migration for you:
+You can also use the paperclip generator to generate the migration for you:
 
 <pre>script/generate paperclip User avatar</pre>
 
