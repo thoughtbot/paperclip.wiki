@@ -3,6 +3,7 @@ h1. Paperclip
 * [[Installation]]
 * [[Usage]]
 * [[Interpolations]]
+* [[Helpful Links]]
 
 h1. Links
 
