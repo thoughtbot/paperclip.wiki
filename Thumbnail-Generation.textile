@@ -14,9 +14,9 @@ end
 Then you use them like this:
 
 <pre>
-<%= image_tag @user.avatar.url %>
-<%= image_tag @user.avatar.url(:thumb) %>
-<%= image_tag @user.avatar.url(:small) %>
+<%= image_tag @user.photo.url %>
+<%= image_tag @user.photo.url(:thumb) %>
+<%= image_tag @user.photo.url(:small) %>
 </pre>
 
 h2. Resizing options
