@@ -13,6 +13,7 @@ What follows is a collection of blog posts, tutorials, and other helpful links a
 * "Easy Upload via URL with Paperclip":http://almosteffortless.com/2008/12/11/easy-upload-via-url-with-paperclip/
 * "Uploading multiple images with Rails and Paperclip":http://infrastacks.com/?p=57
 * "Using Amazon’s CloudFront with Rails & Paperclip":http://blog.tristanmedia.com/2009/09/using-amazons-cloudfront-with-rails-and-paperclip/
+* "Cómo Adjuntar Archivos a un Modelo en Rails":http://viarails.wordpress.com/2009/11/29/como-adjuntar-archivos-a-un-modelo-en-rails/
 * "Uploading multiple images with Rails and Paperclip Rails 2.3.x update":http://www.webyfi.com/?p=222
 * "Using delayed_job to create thumbnails in the background":http://eastblue.org/blag/2009/05/07/delaying-paperclip.html
 * "Shell script for installing ImageMagick on Snow Leopard":http://gist.github.com/224259
