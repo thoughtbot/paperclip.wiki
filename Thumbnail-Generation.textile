@@ -1,0 +1,45 @@
+Common use cases for thumbnails are pretty easy with Paperclip. You define your preferred sizes in your initial @has_attached_file@ call:
+
+<pre>
+class User < ActiveRecord::Base
+  # Paperclip
+  has_attached_file :photo,
+    :styles => {
+      :thumb => "100x100#",
+      :small  => "150x150>",
+      :medium => "200x200" }
+end
+</pre>
+
+Then you use them like this:
+
+<pre>
+<%= image_tag @user.avatar.url %>
+<%= image_tag @user.avatar.url(:thumb) %>
+<%= image_tag @user.avatar.url(:small) %>
+</pre>
+
+h2. Resizing options
+
+Default behavior is to resize the image and maintain aspect ratio (i.e. the :medium version of a 300x150 image will be 200x100).  Some commonly used options are:
+
+* trailing @#@, thumbnail will be centrally cropped, ensuring the requested dimensions.
+* trailing @>@, thumbnail will only be modified if it is currently larger requested dimensions. (i.e. the :small thumb for a 120x80 original image will be unchanged)
+
+You can see a "complete list of ImageMagick options":http://www.imagemagick.org/Usage/resize/#shrink for more. 
+
+h2. Generating/regenerating your thumbnails
+
+You can (re)generate your thumbnails on mass with Paperclip's rake tasks. Using our example class above:
+
+@rake paperclip:refresh:thumbnails CLASS=User@
+
+If you are using the gem required version of paperclip "the rake tasks":http://github.com/thoughtbot/paperclip/tree/master/tasks may not be auto-loaded, but you can copy them into your @lib/tasks@ directory if need.
+
+If you need more manual control or have a lot of thumbnails and only want to process a few, you can use @#reprocess!@ like so:
+
+<pre>
+users_to_reprocess.each do |user|
+  user.photo.reprocess!
+end
+</pre>
