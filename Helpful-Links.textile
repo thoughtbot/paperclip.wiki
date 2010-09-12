@@ -12,3 +12,4 @@ What follows is a collection of blog posts, tutorials, and other helpful links a
 * "Easy Upload via URL with Paperclip":http://almosteffortless.com/2008/12/11/easy-upload-via-url-with-paperclip/
 * "Uploading multiple images with Rails and Paperclip":http://infrastacks.com/?p=57
 * "Using Amazon’s CloudFront with Rails & Paperclip":http://blog.tristanmedia.com/2009/09/using-amazons-cloudfront-with-rails-and-paperclip/
+* "Uploading multiple images with Rails and Paperclip Rails 2.3.x update":http://www.webyfi.com/?p=222
