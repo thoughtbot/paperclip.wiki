@@ -4,3 +4,7 @@ What follows is a collection of blog posts, tutorials, and other helpful links a
 * "Testing Paperclip with Shoulda":http://giantrobots.thoughtbot.com/2008/6/3/testing-paperclip-with-shoulda
 * "Goodbye attachment_fu, hello Paperclip":http://thewebfellas.com/blog/2008/11/2/goodbye-attachment_fu-hello-paperclip
 * "Collecting all attachments using Paperclip":http://almosteffortless.com/2009/01/31/collecting-all-attachments-using-paperclip/
+* "Randomize Filename in Paperclip":http://almosteffortless.com/2009/03/22/randomize-filename-in-paperclip/
+*"Speeding up Paperclip Tests by… a LOT":http://almosteffortless.com/2009/03/12/speeding-up-paperclip-tests-by-a-lot/
+*"Stubbing out S3 calls in Paperclip":http://almosteffortless.com/2009/01/25/stubbing-out-s3-calls-in-paperclip/
+*"Easy Upload via URL with Paperclip":http://almosteffortless.com/2008/12/11/easy-upload-via-url-with-paperclip/
