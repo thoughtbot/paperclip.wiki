@@ -3,13 +3,9 @@ h1. Paperclip
 * [[Usage]]
 * [[Installation]]
 * [[Interpolations]]
-* [[Mulitple Attachments]]
-* [[Processors]]
-* [[Event Handling]]
-* [[Writing Tests for Models with Attachments]]
 
-h1. Important Links
+h1. Links
 
+* Submit bugs/patches at "GitHub Issues":http://github.com/thoughtbot/paperclip/issues
+* Ask questions at "Google Group":http://groups.google.com/group/paperclip-plugin
 * "Project Home Page":http://thoughtbot.com/projects/paperclip
-* "Lighthouse":http://thoughtbot.lighthouseapp.com/projects/8794-paperclip/overview
-* "Google Group":http://groups.google.com/group/paperclip-plugin
