@@ -18,3 +18,5 @@ You can use paperclip as a plugin as well like so:
 h2. Dependencies
 
 Only "ImageMagick":http://www.imagemagick.org, which you can install quite easily install via apt, yum, or port, or the package manager of your choice. (If you are on a Mac, "this shell script":http://gist.github.com/224259 will make installing ImageMagick very easy.)
+
+If you plan on using any post-processing with ImageMagick, it requires ghostscript for pdf files. It is not always installed as a dependancy with ImageMagick through package management, so depending on your environment, you might need to install it separately. 
