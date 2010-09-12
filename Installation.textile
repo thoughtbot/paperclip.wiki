@@ -1,0 +1,2 @@
+In console, type:
+script/plugin install git://github.com/thoughtbot/paperclip.git
