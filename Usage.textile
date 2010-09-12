@@ -1,0 +1,35 @@
+h1. Simple Example
+
+In your model:
+
+<pre>
+class User < ActiveRecord::Base
+  has_attached_file :avatar, 
+                    :styles => { :medium => "300x300>",
+                                 :thumb => "100x100>" }
+end
+</pre>
+
+In your edit and new views:
+
+<pre>
+<% form_for :user, :html => { :multipart => true } do |form| %>
+  <%= form.file_field :avatar %>
+<% end %>
+</pre>
+
+In your controller:
+
+<pre>
+def create
+  @user = User.create( params[:user] )
+end
+</pre>
+
+In your show view:
+
+<pre>
+<%= image_tag @user.avatar.url %>
+<%= image_tag @user.avatar.url(:medium) %>
+<%= image_tag @user.avatar.url(:thumb) %>
+</pre>
