@@ -1,4 +1,4 @@
-h2. Using Paperclip
+h1. Using Paperclip
 
 * [[Installation]]
 * [[Interpolations]]
@@ -6,7 +6,7 @@ h2. Using Paperclip
 * [[Processors]]
 * [[Event Handling]]
 
-h2. Important Links
+h1. Important Links
 
 * "Project Home Page":http://thoughtbot.com/projects/paperclip
 * "Lighthouse":http://thoughtbot.lighthouseapp.com/projects/8794-paperclip/overview
