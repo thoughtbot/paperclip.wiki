@@ -1,6 +1,6 @@
-.h1 Tips
+h1. Tips
 
-.h2 Removing the time caching
+h2. Removing the time caching
 
 Time caching is what paperclip uses so the file is not cached.  It looks like this when you ask for an image:
 /path/to/file.jpg?1272933550
