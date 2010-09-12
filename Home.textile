@@ -5,6 +5,7 @@ h1. Using Paperclip
 * [[Mulitple Attachments]]
 * [[Processors]]
 * [[Event Handling]]
+* [[Writing Tests for Models with Attachments]]
 
 h1. Important Links
 
