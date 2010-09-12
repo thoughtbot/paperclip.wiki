@@ -1,7 +1,7 @@
 h1. Paperclip
 
-* [[Usage]]
 * [[Installation]]
+* [[Usage]]
 * [[Interpolations]]
 
 h1. Links
