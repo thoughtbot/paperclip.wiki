@@ -1,16 +1,7 @@
-h2. Removing the time caching
+h2. Removing Timestamps
 
-Time caching is what paperclip uses so the file is not cached.  It looks like this when you ask for an image:
-/path/to/file.jpg?1272933550
-
-The '?1272933550' on the end is the time caching.
-
-I've found that sometimes you cannot use the caching such as when you are dealing with pdf_writer.  Here is how to remove the time caching.
+Paperclip will automatically add a timestamp to the end of urls in an effort to ease caching. This isn't always what you want, though. To remove this, pass "false" as the second argument to #url, and the url will be generated without the timestamp.
 
 <code>	
 <%= image_tag @image.source.url(:large, false) %>
-</code>
-or
-<code>
-<img alt="Foo" src="<%= @user.photos.data.url.split("?")[0] %>" />
 </code>
