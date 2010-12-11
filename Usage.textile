@@ -22,7 +22,11 @@ class AddAvatarColumnsToUser < ActiveRecord::Migration
 
 You can also use the paperclip generator to generate the migration for you:
 
+Rails 2:
 <pre>script/generate paperclip User avatar</pre>
+
+Rails 3:
+<pre>rails generate paperclip User avatar</pre>
 
 In your model:
 
@@ -40,6 +44,16 @@ In your edit and new views:
 <pre>
 <% form_for :user, :html => { :multipart => true } do |form| %>
   <%= form.file_field :avatar %>
+<% end %>
+</pre>
+
+Rails 3 users may want to change the _form.html.erb partial
+
+<pre>
+<%= form_for(@user, :html => { :multipart => true }) do |f| %>
+  <div class="field">
+	<%= f.file_field :poster %>
+  </div>
 <% end %>
 </pre>
 
