@@ -21,3 +21,4 @@ What follows is a collection of blog posts, tutorials, and other helpful links a
 * "A plugin to transliterate сyrillic symbols in file name":http://github.com/sekrett/translit_paperclip_file_name
 * "Paperclip processor to generate thumbnail from video":http://github.com/sekrett/paperclip_video_thumbnail
 * "Paperclip processor to generate SWF from PDF":https://github.com/Krule/pdf_to_swf-paperclip-processor
+* "Storing paperclip attachments as CouchDB attachments":http://forrst.com/posts/Storing_paperclip_attachments_as_CouchDB_attachm-1bQ
