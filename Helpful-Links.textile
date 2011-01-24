@@ -20,3 +20,4 @@ What follows is a collection of blog posts, tutorials, and other helpful links a
 * "For migrating from filesystem storage to Amazon S3":http://gist.github.com/646751
 * "A plugin to transliterate сyrillic symbols in file name":http://github.com/sekrett/translit_paperclip_file_name
 * "Paperclip processor to generate thumbnail from video":http://github.com/sekrett/paperclip_video_thumbnail
+* "Paperclip processor to generate SWF from PDF":https://github.com/Krule/pdf_to_swf-paperclip-processor
