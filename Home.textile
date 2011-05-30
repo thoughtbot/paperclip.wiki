@@ -6,8 +6,8 @@ Paperclip is a plugin for Ruby on Rails’ ActiveRecord that lets files work as 
 * [[Usage]]
 * [[Thumbnail Generation]]
 * [[Interpolations]]
-* [[Helpful Links]]
 * [[Restricting Acces to Objects Stored on Amazon S3]]
+* [[Helpful Links]]
 
 h1. Links
 
