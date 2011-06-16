@@ -56,7 +56,7 @@ You can use a @before_post_process@ filter to avoid post processing. For example
 
 <pre>
 before_post_process :check_file_size
-def check_file_validity
+def check_file_size
   valid?
   errors[:image_file_size].blank?
 end
