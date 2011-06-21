@@ -19,6 +19,19 @@ Then you use them like this:
 <%= image_tag @user.photo.url(:small) %>
 </pre>
 
+:styles also accepts a lambda, enabling you to access the instance being operated on:
+
+<pre>
+class User < ActiveRecord::Base
+  # Paperclip
+  has_attached_file :photo,
+    :styles => lambda { |a|
+                        { :thumb => '200x100>',
+                          :user_defined => "#{a.instance.width}x#{a.instance.height}#" }
+                      }
+end
+</pre>
+
 h2. Resizing options
 
 Default behavior is to resize the image and maintain aspect ratio (i.e. the :medium version of a 300x150 image will be 200x100).  Some commonly used options are:
