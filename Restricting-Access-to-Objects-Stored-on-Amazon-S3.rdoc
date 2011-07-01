@@ -12,7 +12,7 @@ Restricting access can seem a bit tricky since Amazon â€“ rather than your app â
    :s3_permissions => :private,
    :path => "photos/:id/:filename"
 
-At this point, any uploaded <tt>anuual_reports</tt> should be inaccessible.
+At this point, any uploaded <tt>annual_reports</tt> should be inaccessible.
 
 === 2. Create a download action in your controller:
 
