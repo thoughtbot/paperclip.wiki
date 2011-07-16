@@ -10,7 +10,7 @@ Paperclip::Attachment.default_options.update({
   :hash_secret => "SOME_RANDOM_SECRET"
 })
 ```
-You can generate the :has_secret using SecureRandom.base64(128) from the rails console to generate a relatively secure random hash.
+You can generate the :hash_secret using SecureRandom.base64(128) from the rails console to generate a relatively secure random hash.
 
 **Tip:** you can also configure your S3 credentials and other processing defaults in this file, but this is out of this page's scope.
 
