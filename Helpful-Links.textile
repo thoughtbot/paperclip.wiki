@@ -1,6 +1,5 @@
 What follows is a collection of blog posts, tutorials, and other helpful links about using Paperclip. If you've written something about the library or know of someone who has feel free add it in.
 
-* "Using paperclip, uploadify and delayed_job for aynchronous multiple file uploads to amazon s3":http://github.com/pkordel/uploadify_paperclip_demo
 * "Testing Paperclip with Shoulda":http://robots.thoughtbot.com/post/159807028/testing-paperclip-with-shoulda
 * "Goodbye attachment_fu, hello Paperclip":http://thewebfellas.com/blog/2008/11/2/goodbye-attachment_fu-hello-paperclip
 * "Video thumbnails with FFmpeg and Paperclip":http://thewebfellas.com/blog/2009/2/22/video-thumbnails-with-ffmpeg-and-paperclip
@@ -11,7 +10,6 @@ What follows is a collection of blog posts, tutorials, and other helpful links a
 * "Stubbing out S3 calls in Paperclip":http://almosteffortless.com/2009/01/25/stubbing-out-s3-calls-in-paperclip/
 * "Easy Upload via URL with Paperclip":http://almosteffortless.com/2008/12/11/easy-upload-via-url-with-paperclip/
 * "Using Amazon’s CloudFront with Rails & Paperclip":http://blog.tristanmedia.com/2009/09/using-amazons-cloudfront-with-rails-and-paperclip/
-* "Using delayed_job to create thumbnails in the background":http://eastblue.org/blag/2009/05/07/delaying-paperclip.html
 * "Shell script for installing ImageMagick on Snow Leopard":http://gist.github.com/224259
 * "Cómo Adjuntar Archivos a un Modelo en Rails":http://viarails.wordpress.com/2009/11/29/como-adjuntar-archivos-a-un-modelo-en-rails/  (full tutorial in Spanish)
 * "For migrating from filesystem storage to Amazon S3":http://gist.github.com/646751
