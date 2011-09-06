@@ -73,6 +73,18 @@ In your show view:
 <%= image_tag @user.avatar.url(:thumb) %>
 </pre>
 
+h2. Warning about reusing attachment names
+
+Please keep in mind that the default URL location interpolation given by Paperclip is "/system/:attachment/:id/:style/:filename".
+
+Given the above, if you have more than one model in your application which is using the same name for the attachment e.g. User and Admin models both have "avatar" as the name of attachment, then you may run into clashes as avatars for both User and Admin will remain in the same directory and if they happen to have the same filename, then it will lead to unexpected attachments being visible in User or Admin instances. It is therefore suggested that you change the default URL interpolation to
+
+<pre>
+class User
+  has_attached_file :avatar, :url => '/system/:class/:attachment/:id/:style/:filename' # this should be provided in at least one of the models having the same named attachments.
+end
+</pre>
+
 h1. Style Geometry Configuration
 
 <pre>
