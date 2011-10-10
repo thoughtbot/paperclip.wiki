@@ -20,4 +20,4 @@ What follows is a collection of blog posts, tutorials, and other helpful links a
 * "Storing paperclip attachments as CouchDB attachments":http://forrst.com/posts/Storing_paperclip_attachments_as_CouchDB_attachm-1bQ
 * "Delayed processing of attachements":https://github.com/jstorimer/delayed_paperclip using delayed_job, resque or roll your own.
 * "Combine Mongoid, Resque and Paperclip":https://github.com/kellym/mongoid_paperclip_queue to queue attachment processing in the background on Mongoid models.
-
+* "Identify paperclip attachment files that are not attached to any record":https://gist.github.com/1276437
