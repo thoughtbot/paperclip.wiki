@@ -1,3 +1,23 @@
+Interpolations are the preferred method of allowing urls and paths to be dynamic. They work for `:url`, `:path`, and `:default_url`. See [Paperclip::Interpolations](https://github.com/thoughtbot/paperclip/blob/master/lib/paperclip/interpolations.rb) for a list of some of the built-in interpolations.
+
+You can add your own interpolations very easily. Say, for example, that you have an article with a category, and you wanted to have a different default image based on the category of the article. You could do something like this:
+
+```ruby
+has_attached_file :image, :default_url => "/public/missing/:category_name.png"
+```
+
+The interpolation would look like this:
+
+```ruby
+Paperclip.interpolates :category_name do |attachment, style|
+  attachment.instance.category.name
+end
+```
+
+Then, when you call `@article.image.url`, you'll get `"/public/missing/awesome_category.png"`
+
+h2. Interpolating access tokens
+
 I assume that you want to use random access_token in path and it is saved in database.
 
 ### define attachment
