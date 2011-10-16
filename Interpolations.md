@@ -16,7 +16,7 @@ end
 
 Then, when you call `@article.image.url`, you'll get `"/public/missing/awesome_category.png"`
 
-h2. Interpolating access tokens
+## Interpolating access tokens
 
 I assume that you want to use random access_token in path and it is saved in database.
 
