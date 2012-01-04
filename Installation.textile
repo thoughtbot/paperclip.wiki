@@ -4,6 +4,8 @@ This is the recommended approach for using Paperclip. In your config/environment
 
 @config.gem 'paperclip', :source => 'http://rubygems.org'@
 
+Alternatively it is possible to add @gem "paperclip", "~> 2.0"@ to the Gemfile.
+
 Then run:
 
 @rake gems:install@
