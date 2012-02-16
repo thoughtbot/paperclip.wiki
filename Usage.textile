@@ -38,6 +38,17 @@ class User < ActiveRecord::Base
 end
 </pre>
 
+And in Rails 3 you should set the attachment attribute to be accessible:
+
+<pre>
+class User < ActiveRecord::Base
+  attr_accessible :avatar, 
+  has_attached_file :avatar, 
+                    :styles => { :medium => "300x300>",
+                                 :thumb => "100x100>" }
+end
+</pre>
+
 
 In your edit and new views:
 
