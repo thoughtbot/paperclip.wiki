@@ -1,4 +1,4 @@
-== How permission work by default.
+== How permissions work by default.
 By default paperclip sets permissions for all AS3 uploads as <tt>:public_read</tt>. This means your files are totally wide open (i.e. they can be accessed by anyone simply by pasting the AS3 url into the browser).
 
 == What if you need to restrict access?
