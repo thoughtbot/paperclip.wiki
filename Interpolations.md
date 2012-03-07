@@ -27,7 +27,7 @@ I assume that you want to use random access_token in path and it is saved in dat
       :default_style => :medium,
       :use_timestamp => false,
       :url => '/system/:access_token/foto_:style.:extension',
-      :path => ':rails_root/public/system/:access_token/foto_:style.:extension',
+      :path => ':rails_root/public:url',
       :styles => { :medium => "470x320", :small => "162x107" }
 
 ### generate access_token and interpolate it
