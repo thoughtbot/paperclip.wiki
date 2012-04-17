@@ -26,7 +26,7 @@ h1. Screencasts
 
 h1. Commonly needed functionality
 
-* [[Extracting dimensions]]
+* [[Extracting image dimensions]]
 * [[Extracting mp3 metadata]]
 
 h1. Model Name Restrictions
