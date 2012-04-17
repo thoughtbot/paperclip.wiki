@@ -12,8 +12,8 @@ The best way of storing image dimensions is to calculate them upon creating a fi
 #  upload_updated_at   :datetime
 #  dimensions          :string(30)
 
+has_attached_file :upload
 before_save :extract_dimensions
-
 serialize :dimensions
 
 # Helper method to determine whether or not an attachment is an image.
