@@ -2,7 +2,7 @@ The best way of storing image dimensions is to calculate them upon creating a fi
 
 **Asset.rb**
 
-```
+```ruby
 # Table name: assets
 #
 #  id                  :integer(4)      not null, primary key
@@ -38,7 +38,7 @@ end
 
 **AssetsController.rb**
 
-```
+```ruby
 @asset = Asset.find(params[:id])
 width, height = @asset.upload.dimensions
 ```
