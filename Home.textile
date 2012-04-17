@@ -24,6 +24,11 @@ h1. Screencasts
 * "Rails 3 and Multiple File Uploads with Paperclip":http://emersonlackey.com/article/paperclip-with-rails-3
 * "Rails 2 and Multiple File Uploads with Paperclip":http://www.emersonlackey.com/article/rails-paperclip-multiple-file-uploads
 
+h1. Commonly needed functionality
+
+* [[Extracting dimensions]]
+* [[Extracting mp3 metadata]]
+
 h1. Model Name Restrictions
 
 Paperclip will sometimes take issue with applications that use the following model names:
