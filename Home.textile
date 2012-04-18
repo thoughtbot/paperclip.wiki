@@ -26,6 +26,7 @@ h1. Screencasts
 
 h1. Commonly needed functionality
 
+* [[Conditionally resizing images]]
 * [[Extracting image dimensions]]
 * [[Extracting mp3 metadata]]
 
