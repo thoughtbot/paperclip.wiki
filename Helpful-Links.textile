@@ -14,7 +14,7 @@ What follows is a collection of blog posts, tutorials, and other helpful links a
 * "Cómo Adjuntar Archivos a un Modelo en Rails":http://viarails.wordpress.com/2009/11/29/como-adjuntar-archivos-a-un-modelo-en-rails/  (full tutorial in Spanish)
 * "For migrating from filesystem storage to Amazon S3":http://gist.github.com/646751
 * "A plugin to transliterate сyrillic symbols in file name":http://github.com/sekrett/translit_paperclip_file_name
-* "Paperclip processor to generate thumbnail from video":http://github.com/sekrett/paperclip_video_thumbnail
+* "Paperclip processor to generate thumbnail from video":https://github.com/owahab/paperclip-ffmpeg
 * "Paperclip processor to generate SWF from PDF":https://github.com/Krule/pdf_to_swf-paperclip-processor
 * "Paperclip processor to generate MP3 from WAV files":https://github.com/moonflash/wav-mp3-demo
 * "Storing paperclip attachments as CouchDB attachments":http://forrst.com/posts/Storing_paperclip_attachments_as_CouchDB_attachm-1bQ
