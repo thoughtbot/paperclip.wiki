@@ -1,6 +1,6 @@
 <h1 style="background: url('http://thoughtbot.widgetfinger.com/assets/11/original/icon-paperclip60.gif') no-repeat; padding-left: 65px; height: 70px; padding-top: 12px !important;">paperclip</h1>
 
-Paperclip is a plugin for Ruby on Rails’ ActiveRecord that lets files work as simply as any other attributes do. There are no extra database tables, only one library to install for image processing, and the ease of being able to refer to your files as easily as you refer to your other attributes!
+Paperclip is a plugin for Ruby on Rails’ ActiveRecord that lets files work as simply as any other attributes do. There are no extra database tables, only one library to install for image processing, and the ease of being able to refer to your files as easily as you refer to your other attributes.
 
 * [[Installation]]
 * [[Usage]]
