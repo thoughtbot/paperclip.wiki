@@ -41,6 +41,24 @@ Default behavior is to resize the image and maintain aspect ratio (i.e. the :med
 
 You can see a "complete list of ImageMagick options":http://www.imagemagick.org/Usage/resize for more. 
 
+h2. Optimizing thumbnails for the web
+
+If you're creating thumbnails for heavy images, you can greatly reduce sizes for your thumbnails by stripping EXIF data and controlling compression options.
+
+Check out the @-strip@, @-quality@ and @-thumbnail@ options from "ImageMagick's options":http://www.imagemagick.org/Usage/resize/#thumbnail. You can expect thumbnails to be 5-10x lighter in size.
+
+Here's an example on how to apply these flags to your thumbnails:
+
+<pre>
+  # Paperclip
+  has_attached_file :photo,
+    :styles => {
+      :thumb => "100x100#" },
+    :convert_options => {
+      :thumb => "-quality 75 -strip" }
+</pre>
+
+
 h2. Generating/regenerating your thumbnails
 
 You can (re)generate your thumbnails <em>en masse</em> with Paperclip's rake tasks. Using our example class above:
