@@ -40,5 +40,5 @@ end
 
 ```ruby
 @asset = Asset.find(params[:id])
-width, height = @asset.upload.dimensions
+width, height = @asset.dimensions
 ```
