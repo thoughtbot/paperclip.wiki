@@ -65,7 +65,7 @@ You can (re)generate your thumbnails <em>en masse</em> with Paperclip's rake tas
 
 @rake paperclip:refresh:thumbnails CLASS=User@
 
-or to refresh all or your defined styles in one go (:thumb, :small, :medium from the above example) 
+or to refresh all of your defined styles in one go (:thumb, :small, :medium from the above example) 
 
 @rake paperclip:refresh CLASS=User@
 
