@@ -29,6 +29,7 @@ h1. Commonly needed functionality
 * [[Conditionally resizing images]]
 * [[Extracting image dimensions]]
 * [[Extracting mp3 metadata]]
+* [[Attachment downloaded from a URL]]
 
 h1. Model Name Restrictions
 
