@@ -23,3 +23,4 @@ What follows is a collection of blog posts, tutorials, and other helpful links a
 * "Identify paperclip attachment files that are not attached to any record":https://gist.github.com/1276437
 * "Changing Paperclip’s Directory Structure":http://spectator.in/2012/02/15/changing-paperclips-directory-structure/
 * "Normalizing Paperclip’s Filenames":http://spectator.in/2012/02/15/normalizing-paperclips-filenames/
+* "SFTP Storage gem":https://github.com/spectator/paperclip-sftp
