@@ -22,11 +22,9 @@ NOTE: `master` is where active development happens and IS NOT RECOMMENDED for pr
 
 For Non-Rails usage, you must include the `Paperclip::Glue` module into your model:
 
-``` ruby
-  class ModuleName < ActiveRecord::Base
-    include Paperclip::Glue
-    ...
-  end
-``` 
+    class ModuleName < ActiveRecord::Base
+      include Paperclip::Glue
+      ...
+    end 
 
 When Rails loads, it will automatically add this module, so you don't have to worry about it there.
