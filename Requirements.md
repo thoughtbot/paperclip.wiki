@@ -16,7 +16,9 @@ directory to its path.
 
 In development mode, you might add this line to `config/environments/development.rb)`:
 
-    Paperclip.options[:command_path] = "/usr/local/bin/"
+``` ruby
+  Paperclip.options[:command_path] = "/usr/local/bin/"
+```
 
 If you're on Mac OS X, you'll want to run the following with Homebrew:
 
