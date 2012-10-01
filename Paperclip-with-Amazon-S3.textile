@@ -15,4 +15,4 @@ bc. class User < ActiveRecord::Base
 end
 
 You may need to state the s3 host_name if other than US standard:
-http://rubydoc.info/gems/paperclip/Paperclip/Storage/S3#s3_protocol-instance_method
+"http://rubydoc.info/gems/paperclip/Paperclip/Storage/S3#s3_protocol-instance_method":http://rubydoc.info/gems/paperclip/Paperclip/Storage/S3#s3_protocol-instance_method
