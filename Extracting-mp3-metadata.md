@@ -44,7 +44,7 @@ end
 private
 
 # Retrieves metadata for MP3s
-def extract_dimensions
+def extract_metadata
   return unless audio?
   path = upload.queued_for_write[:original].path
   open_opts = { :encoding => 'utf-8' }
