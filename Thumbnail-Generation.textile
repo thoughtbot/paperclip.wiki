@@ -74,7 +74,7 @@ a list of styles will be defined or updated in a file "/public/system/paperclip_
 
 @rake paperclip:refresh:missing_styles@
 
-If you are using the gem required version of paperclip "the rake tasks":http://github.com/thoughtbot/paperclip/tree/master/tasks may not be auto-loaded, but you can copy them into your @lib/tasks@ directory if needed.
+If you are using the gem required version of paperclip "the rake tasks":http://github.com/thoughtbot/paperclip/tree/master/lib/tasks may not be auto-loaded, but you can copy them into your @lib/tasks@ directory if needed.
 
 If you need more manual control or have a lot of thumbnails and only want to process a few, you can use @#reprocess!@ like so:
 
