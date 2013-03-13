@@ -1,5 +1,4 @@
-
-
+Interpolations are the preferred method of allowing urls and paths to be dynamic. They work for `:url`, `:path`, and `:default_url`. See [Paperclip::Interpolations](https://github.com/thoughtbot/paperclip/blob/master/lib/paperclip/interpolations.rb) for a list of some of the built-in interpolations.
 
 You can add your own interpolations very easily. Say, for example, that you have an article with a category, and you wanted to have a different default image based on the category of the article. You could do something like this:
 
