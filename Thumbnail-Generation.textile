@@ -84,6 +84,14 @@ users_to_reprocess.each do |user|
 end
 </pre>
 
+Additionally, if you want to only reprocess a single style you may do so like:
+
+<pre>
+users_to_reprocess.each do |user|
+  user.photo.reprocess! :medium
+end
+</pre>
+
 h2. Prevent thumbnail generation for invalid uploads
 
 If you upload a file that is too large or otherwise doesn't fit the requirements, paperclip still processes all styles during assignment before the model object is recognized as invalid during @#save@. This can be a huge waste of time if you're working with big files and/or many styles.
