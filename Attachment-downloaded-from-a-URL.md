@@ -5,7 +5,7 @@ There are times when you want the user to give you a URL to fetch an attachment 
 ```ruby
 class User < ActiveRecord::Base
   attr_reader :avatar_remote_url
-  has_attachment :avatar
+  has_attached_file :avatar
 
   def avatar_remote_url=(url_value)
     self.avatar = URI.parse(url_value)
