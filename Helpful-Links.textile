@@ -12,6 +12,7 @@ What follows is a collection of blog posts, tutorials, and other helpful links a
 * "Paperclip processor to generate thumbnail from video":https://github.com/owahab/paperclip-ffmpeg
 * "Paperclip processor to generate SWF from PDF":https://github.com/Krule/pdf_to_swf-paperclip-processor
 * "Paperclip processor to generate MP3 from WAV files":https://github.com/moonflash/wav-mp3-demo
+* "Paperclip processor to generate waveform images from audio files":https://github.com/atd/paperclip_waveform
 * "Storing paperclip attachments as CouchDB attachments":http://forrst.com/posts/Storing_paperclip_attachments_as_CouchDB_attachm-1bQ
 * "Delayed processing of attachements":https://github.com/jrgifford/delayed_paperclip using delayed_job, resque or roll your own.
 * "Combine Mongoid, Resque and Paperclip":https://github.com/kellym/mongoid_paperclip_queue to queue attachment processing in the background on Mongoid models.
