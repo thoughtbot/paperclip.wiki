@@ -1,6 +1,6 @@
 After changing attachment's :path setting images need to be recreated. You can use the following rake task
 
-`
+```
 # Assuming you had a model like this
 #
 # class Post
@@ -26,4 +26,4 @@ namespace :paperclip do
     end
   end
 end
-`
+```
