@@ -20,6 +20,8 @@ namespace :paperclip do
           image = File.new filename
           post.image = image
           post.save
+          # if there are multiple styles, you want to recreate them :
+          post.image.reprocess! 
           image.close
         end
       end
