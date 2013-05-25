@@ -1,6 +1,6 @@
 After changing attachment's :path setting images need to be recreated. You can use the following rake task
 
-```
+```ruby
 # Assuming you had a model like this
 #
 # class Post
