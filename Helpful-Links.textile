@@ -1,5 +1,6 @@
 What follows is a collection of blog posts, tutorials, and other helpful links about using Paperclip. If you've written something about the library or know of someone who has feel free add it in.
 
+* "Direct uploads to S3 with Rails, Paperclip, and s3_direct_upload":http://blog.littleblimp.com/post/53942611764/direct-uploads-to-s3-with-rails-paperclip-and
 * "Testing Paperclip with Shoulda":http://robots.thoughtbot.com/post/159807028/testing-paperclip-with-shoulda
 * "Goodbye attachment_fu, hello Paperclip":http://thewebfellas.com/blog/2008/11/2/goodbye-attachment_fu-hello-paperclip
 * "Video thumbnails with FFmpeg and Paperclip":http://thewebfellas.com/blog/2009/2/22/video-thumbnails-with-ffmpeg-and-paperclip
