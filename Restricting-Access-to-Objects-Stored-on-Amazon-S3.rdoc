@@ -6,25 +6,31 @@ Restricting access can seem a bit tricky since Amazon â€“ rather than your app â
 
 === 1. Set <tt>:s3_permissions</tt> to <tt>:private</tt> in your paperclip model:
 
+```ruby
   has_attached_file :annual_report,
    :storage => :s3,
    :s3_credentials => "#{Rails.root}/config/s3.yml",
    :s3_permissions => :private,
    :path => "photos/:id/:filename"
+```
 
 At this point, any uploaded <tt>annual_reports</tt> should be inaccessible.
 
 === 2. Create a download action in your controller:
 
+```ruby
   def download
     redirect_to @department.annual_report.expiring_url(10)
   end
+```
 
 This action simply catches the request and redirects to the AS3 url. But notice the <tt>expiring_url</tt> method call. This is where the magic happens. The method creates a temporarily authenticated url set to expire after 10 seconds. Now the only way to access the annual_report is through the download action.
 
 Assuming you've set things up correctly (don't forget about routing), you can now use this action in your views:
 
-  <%= link_to "View Annual Report", download_annual_report_path(@department) %>
+```ruby
+<%= link_to "View Annual Report", download_annual_report_path(@department) %>
+```
 
 === 3. Setup authorization for the download action
 
