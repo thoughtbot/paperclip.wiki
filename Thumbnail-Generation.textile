@@ -13,7 +13,7 @@ end
 
 Then you use them like this:
 
-```ruby
+```erb
 <%= image_tag @user.photo.url %>
 <%= image_tag @user.photo.url(:thumb) %>
 <%= image_tag @user.photo.url(:small) %>
