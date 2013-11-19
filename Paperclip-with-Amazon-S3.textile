@@ -1,6 +1,6 @@
 You can use Paperclip for saving files to Amazon S3.
 
-see also https://devcenter.heroku.com/articles/paperclip-s3
+see also "https://devcenter.heroku.com/articles/paperclip-s3:https://devcenter.heroku.com/articles/paperclip-s3"
 
 "http://rubydoc.info/gems/paperclip/Paperclip/Storage/S3":http://rubydoc.info/gems/paperclip/Paperclip/Storage/S3
 
