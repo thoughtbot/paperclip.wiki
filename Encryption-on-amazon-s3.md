@@ -18,6 +18,8 @@ has_attached_file :file, s3_permissions: :private,
 
 
 ### Client Side Encryption
-If you need client side encryption, from your server to S3, you will need to use an encryption pre-processor.
+Presumably, SSL is being used to encrypt data transferred between clients and servers.
 
-If you need client side encryption, from your client to your server, you will need to handle this outside of paperclip with a client-side encryption library.
+However, if explicit client side encryption is needed from your server to S3, an encryption pre-processor would be needed.
+
+If explicit client side encryption from your client to your server, this must be handled outside the scope of paperclip with a client-side encryption library.
