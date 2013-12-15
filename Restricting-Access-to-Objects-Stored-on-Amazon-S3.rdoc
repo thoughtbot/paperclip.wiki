@@ -24,7 +24,7 @@ At this point, any uploaded <tt>annual_reports</tt> should be inaccessible.
   end
 ```
 
-This action simply catches the request and redirects to the AS3 url. But notice the <tt>expiring_url</tt> method call. This is where the magic happens. The method creates a temporarily authenticated url set to expire after 10 seconds. Now the only way to access the annual_report is through the download action.
+This action simply catches the request and redirects to the AS3 url. But notice the <tt>expiring_url</tt> method call. This is where the magic happens. The method creates a temporarily authenticated url set to expire after 10 seconds. Now the only way to access the annual_report is through the download action. <em>Note: If you are using fog as your provider, pass the expiration time rather than the number of seconds until the url expires, i.e. <tt>Time.now + 10.seconds</tt>.</em>
 
 Assuming you've set things up correctly (don't forget about routing), you can now use this action in your views:
 
