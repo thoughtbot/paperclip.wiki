@@ -1,5 +1,5 @@
 ## Purpose
-To secure your attachments by hiding the actual directory structure from preying eyes.
+To secure your attachments by hiding the actual directory structure from prying eyes.
 
 ## Configuration
 Add an initializer in your config, for instance `config/initializers/paperclip_defaults.rb` and add the following snippet:
