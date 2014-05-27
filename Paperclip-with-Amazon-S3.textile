@@ -6,17 +6,41 @@ see also "https://devcenter.heroku.com/articles/paperclip-s3":https://devcenter.
 
 Use gems "aws-sdk" and "paperclip"
 
-In your model, declare: 
+In development.rb:
 
-bc. class User < ActiveRecord::Base
-  has_attached_file :photo,
+```
+  config.paperclip_defaults = {
     :storage => :s3,
-    :bucket => 'S3_BUCKET_NAME',
+    :s3_host_name => 'REMOVE_THIS_LINE_IF_UNNECESSARY',
     :s3_credentials => {
-      :access_key_id => 'AWS_ACCESS_KEY_ID',
-      :secret_access_key => 'AWS_SECRET_ACCESS_KEY'
+      :bucket => 'S3_BUCKET_NAME'
     }
-end
+  }
+```
+
+In production.rb:
+
+```
+  config.paperclip_defaults = {
+    :storage => :s3,
+    :s3_host_name => 'REMOVE_THIS_LINE_IF_UNNECESSARY',
+    :s3_credentials => {
+      :bucket => 'S3_BUCKET_NAME'
+    }
+  }
+```
+
+In aws.yml (automatically loaded by aws-sdk):
+
+```
+development:
+  access_key_id: AWS_ACCESS_KEY_ID
+  secret_access_key: AWS_SECRET_KEY_ID
+
+production:
+  access_key_id: AWS_ACCESS_KEY_ID
+  secret_access_key: AWS_SECRET_KEY_ID
+```
 
 You may need to state the s3 host_name if other than US standard:
 "http://rubydoc.info/gems/paperclip/Paperclip/Storage/S3#s3_protocol-instance_method":http://rubydoc.info/gems/paperclip/Paperclip/Storage/S3#s3_protocol-instance_method
