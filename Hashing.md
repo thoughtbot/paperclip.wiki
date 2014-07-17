@@ -10,6 +10,8 @@ Paperclip::Attachment.default_options.update({
   :hash_secret => "SOME_RANDOM_SECRET"
 })
 ```
+The `:hash` part is generated from `:hash_secret` and the pattern given by the `:hash_data` option, which by default is `":class/:attachment/:id/:style/:updated_at"`.
+
 You can generate the :hash_secret using SecureRandom.base64(128) from the rails console to generate a relatively secure random hash.
 
 **Tip:** you can also configure your S3 credentials and other processing defaults in this file, but this is out of this page's scope.
