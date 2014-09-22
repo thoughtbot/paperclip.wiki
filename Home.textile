@@ -34,6 +34,10 @@ h1. Commonly needed functionality
 * [[Attachment downloaded from a URL]]
 * [[Changing attachment :path]]
 
+h1. Processors
+
+* "paperclip-optimizer":/janfoeh/paperclip-optimizer minify uploaded images
+
 h1. Model Name Restrictions
 
 Paperclip will sometimes take issue with applications that use the following model names:
