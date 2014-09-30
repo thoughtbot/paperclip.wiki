@@ -8,13 +8,13 @@ Paperclip does not use hashing when generating attachment paths, by default:
 # Highlighting default options related 
 # to path/url generation and hashing
 
-> Paperclip::Attachment.default_options
-=> {
-     :hash_data=>":class/:attachment/:id/:style/:updated_at",
-     :hash_digest=>"SHA1",
-     :path=>":rails_root/public:url",
-     :url=>"/system/:class/:attachment/:id_partition/:style/:filename",
-    }
+Paperclip::Attachment.default_options
+# => {
+#     :hash_data=>":class/:attachment/:id/:style/:updated_at",
+#     :hash_digest=>"SHA1",
+#     :path=>":rails_root/public:url",
+#     :url=>"/system/:class/:attachment/:id_partition/:style/:filename",
+#    }
 ```
 
 Add an initializer to modify this behavior:
