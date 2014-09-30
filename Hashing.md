@@ -1,23 +1,37 @@
 ## Purpose
 To secure your attachments by hiding the actual directory structure from prying eyes.
 
-## Configuration
-Add an initializer:
+## Configure Paperclip Defaults
+
+Paperclip does not use hashing when generating attachment paths, by default:
+```
+# Highlighting default options related 
+# to path/url generation and hashing
+
+> Paperclip::Attachment.default_options
+=> {
+     :hash_data=>":class/:attachment/:id/:style/:updated_at",
+     :hash_digest=>"SHA1",
+     :path=>":rails_root/public:url",
+     :url=>"/system/:class/:attachment/:id_partition/:style/:filename",
+    }
+```
+
+Add an initializer to modify this behavior:
 
 ```ruby
 # config/initializers/paperclip_defaults.rb
 
 Paperclip::Attachment.default_options.update({
   :path => ":class/:attachment/:hash/:style.:extension",
-  :hash_secret => ENV[RANDOM_SECRET],
-  :hash_data => ":class/:attachment/:id/:style/:updated_at"
+  :hash_secret => ENV[RANDOM_SECRET]
 })
 ```
-The `:hash` interpolation is generated from `:hash_secret` and the pattern given by the `:hash_data` option, which by default is `":class/:attachment/:id/:style/:updated_at"`, as shown.
+Adding the `:hash` interpolation to the path patters injects a has generated from the `:hash_secret` and `:hash_data` options.
 
-Generate the `:hash_secret` using `SecureRandom.base64(128)` from a rails console to generate a relatively secure random string.
+Generate a `:hash_secret` using `SecureRandom.base64(128)` from a rails console to generate a relatively secure random string.
 
-Once you've got that set up, defining attachments requires no modifications to get the new hashing behavior:
+Once you've got that set up, defining attachments requires no modifications to get the new hashing behavior (except perhaps restarting your development server):
 
 ```ruby
 class Profile
