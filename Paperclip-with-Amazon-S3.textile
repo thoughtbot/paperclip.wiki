@@ -45,4 +45,4 @@ production:
 You may need to state the s3 host_name if other than US standard:
 "http://rubydoc.info/gems/paperclip/Paperclip/Storage/S3#s3_protocol-instance_method":http://rubydoc.info/gems/paperclip/Paperclip/Storage/S3#s3_protocol-instance_method
 
-If you are seeing "Access Denied" errors, make sure your user account has an "Access Policy" set in the [IAM Console](https://console.aws.amazon.com/iam/#home). This can be achieved either by adding your user to a group with a policy attached or by attaching a policy directly to your user.
+If you are seeing "Access Denied" errors, make sure your user account has an "Access Policy" set in the "IAM Console":https://console.aws.amazon.com/iam/#home. This can be achieved either by adding your user to a group with a policy attached or by attaching a policy directly to your user.
