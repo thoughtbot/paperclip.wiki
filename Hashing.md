@@ -27,7 +27,7 @@ Paperclip::Attachment.default_options.update({
   :hash_secret => ENV[RANDOM_SECRET]
 })
 ```
-Adding the `:hash` interpolation to the path patters injects a has generated from the `:hash_secret` and `:hash_data` options.
+Adding the `:hash` interpolation to the path patters injects a hash generated from the `:hash_secret` and `:hash_data` options.
 
 Generate a `:hash_secret` using `SecureRandom.base64(128)` from a rails console to generate a relatively secure random string.
 
