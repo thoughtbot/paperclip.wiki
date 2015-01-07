@@ -34,10 +34,10 @@ end
 
 h2. Resizing options
 
-Default behavior is to resize the image and maintain aspect ratio (i.e. the :medium version of a 300x150 image will be 200x100).  Some commonly used options are:
+Default behavior is to resize the image and maintain aspect ratio (i.e. the @:medium@ version of a 300x150 image will be 200x100).  Some commonly used options are:
 
 * trailing @#@, thumbnail will be centrally cropped, ensuring the requested dimensions.
-* trailing @>@, thumbnail will only be modified if it is currently larger requested dimensions. (i.e. the :small thumb for a 120x80 original image will be unchanged)
+* trailing @>@, thumbnail will only be modified if it is currently larger requested dimensions. (e.g the @:small@ thumb for a 120x80 original image will be unchanged)
 
 You can see a "complete list of ImageMagick options":http://www.imagemagick.org/Usage/resize for more. 
 
