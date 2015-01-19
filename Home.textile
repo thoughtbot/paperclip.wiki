@@ -38,6 +38,10 @@ h1. Processors
 
 * "paperclip-optimizer":/janfoeh/paperclip-optimizer minify uploaded images
 
+h1. Storage
+
+* "paperclip-azure":/supportify/paperclip-azure store paperclip images in a Microsoft Azure Blob.
+
 h1. Model Name Restrictions
 
 Paperclip will sometimes take issue with applications that use the following model names:
