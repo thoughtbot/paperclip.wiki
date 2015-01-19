@@ -40,7 +40,7 @@ h1. Processors
 
 h1. Storage
 
-* "paperclip-azure":/supportify/paperclip-azure store paperclip images in a Microsoft Azure Blob.
+* "paperclip-azure":/supportify/paperclip-azure store paperclip files in a Microsoft Azure Blob.
 
 h1. Model Name Restrictions
 
