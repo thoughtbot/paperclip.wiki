@@ -48,5 +48,3 @@ Paperclip will sometimes take issue with applications that use the following mod
 
 * "Styles"
 * "Attachments"
-
-See if I can edit it?
