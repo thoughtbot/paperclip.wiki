@@ -13,7 +13,7 @@ We want to automate sending out a report by email each week to the user who crea
 
 For this example, I've set up an ActionMailer mailer to send the email, and an ActiveJob job to generate the PDF from values in the Report object. 
 
-Creating the ActiveJob job:
+### Creating the ActiveJob job
 
 ```
 rails g job generateReportPdf
@@ -54,6 +54,7 @@ class GenerateReportPdfJob < ActiveJob::Base
 end
 ```
 
+### Creating the ActionMailer mailer
 Now we create the mailer which will call out to this ActiveJob job to generate the PDF:
 
 ```
