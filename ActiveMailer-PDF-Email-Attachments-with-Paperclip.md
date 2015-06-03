@@ -47,11 +47,15 @@ class GenerateReportPdfJob < ActiveJob::Base
 
     # save PDF to disk
     pdf_path = Rails.root.join('tmp/reports', "#{@report.id}_#{Date.today.iso8601}.pdf")
+    File.open(pdf_path, 'wb') do |file|
+      file << doc_pdf
+    end
 
     @report.pdf = File.open pdf_path
     @report.save!
-  end
-end
+
+    # The report has now been saved elsewhere using Paperclip; we don't need to store it locally
+    File.delete(pdf_path) if File.exist?(pdf_path)
 ```
 
 ### Creating the ActionMailer mailer
