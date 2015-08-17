@@ -1,4 +1,4 @@
-h1. What should be considered when upgrading to Paperclip 4.x
+# What should be considered when upgrading to Paperclip 4.x
 
 
 
