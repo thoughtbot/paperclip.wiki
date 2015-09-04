@@ -6,10 +6,7 @@ To create an attachment style from a from a video using paperclip, define your s
 class User < ActiveRecord::Base
   # Paperclip
   has_attached_file :media,
-    :styles => {
-      :thumb => "100x100#",
-      :small  => "150x150>",
-      :medium => "200x200" }
+    :styles => {:thumb => "400x400#"}
 end
 ```
 
@@ -21,6 +18,6 @@ convert '/var/folders/j2/3rc4mp5j52lg7ps1y2twv2hm0000gn/T/9f7e6ab891348cac0c44db
 
 For more on thumbnail styles see [[Thumbnail Generation]].
 
-> **Note:** ImageMagick does not handle the thumbnail extraction directly. It delegates the extraction to the ffmeg library. If ffmpeg is not installed paperclip will raise `Validation failed: Asset Paperclip::Errors::NotIdentifiedByImageMagickError`.
+> **Note:** ImageMagick does not handle the thumbnail extraction directly. It delegates the extraction to the ffmeg library. If ffmpeg is not available paperclip will raise `Validation failed: Asset Paperclip::Errors::NotIdentifiedByImageMagickError`.
 
 ### FFMPEG compatibility on Heroku
