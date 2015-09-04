@@ -16,7 +16,7 @@ class User < ActiveRecord::Base
 end
 ```
 
-For more on thumbnails see [Thumbnail Generation](Thumbnail Generation)
+For more on thumbnails see [[Thumbnail Generation]].
 
 ---
 It is important to note that ImageMagick does not handle the thumbnail extraction directly. It delegates the extraction to the ffmeg library. If ffmpeg is not installed paperclip will raise `Validation failed: Asset Paperclip::Errors::NotIdentifiedByImageMagickError`.
