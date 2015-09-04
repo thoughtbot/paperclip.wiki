@@ -33,6 +33,7 @@ h1. Commonly needed functionality
 * [[Extracting mp3 metadata]]
 * [[Attachment downloaded from a URL]]
 * [[Changing attachment :path]]
+* [[Video Thumbnails]]
 
 h1. Processors
 
