@@ -13,7 +13,7 @@ end
 In the example above, for a `.mp4` file saved as a media attachment, the following convert command will be executed and logged in your IO stream. The `(file).mp4[0]` indicates the first frame is being extracted.
 
 ```bash
-convert '/var/folders/j2/3rc4mp5j52lg7ps1y2twv2hm0000gn/T/9f7e6ab891348cac0c44db725c6887a520150904-5040-1v5q6mo.mp4[0]' -auto-orient -resize "410x" -crop "410x410+0+102" +repage '/var/folders/j2/3rc4mp5j52lg7ps1y2twv2hm0000gn/T/9f7e6ab891348cac0c44db725c6887a520150904-5040-1v5q6mo20150904-5040-6wnvnr.jpg'
+convert '/var/folders/j2/3rc4mp5j52lg7ps1y2twv2hm0000gn/T/9f7e6ab891348cac0c44db725c6887a520150904-5040-1v5q6mo.mp4[0]' -auto-orient -resize "400x" -crop "410x410+0+102" +repage '/var/folders/j2/3rc4mp5j52lg7ps1y2twv2hm0000gn/T/9f7e6ab891348cac0c44db725c6887a520150904-5040-1v5q6mo20150904-5040-6wnvnr.jpg'
 ```
 
 For more on thumbnail styles see [[Thumbnail Generation]].
