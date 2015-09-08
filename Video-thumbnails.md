@@ -21,7 +21,7 @@ For more on thumbnail styles see [[Thumbnail Generation]].
 > **Note:** ImageMagick does not handle the thumbnail extraction directly. It delegates the extraction to the ffmeg library. If ffmpeg is not available paperclip will raise `Validation failed: Asset Paperclip::Errors::NotIdentifiedByImageMagickError`.
 
 ### FFMPEG compatibility on Heroku
-Override the Heroku default buildpacks by specifying the buildpack with the buildpacks:set command:
+Override the Heroku default buildpacks by specifying the buildpack with the buildpacks api:
 ```
 heroku buildpacks:set https://github.com/heroku/heroku-buildpack-ruby
 ```
