@@ -22,3 +22,6 @@ For more on thumbnail styles see [[Thumbnail Generation]].
 
 ### FFMPEG compatibility on Heroku
 Override the Heroku default buildpacks by specifying the buildpack with the buildpacks:set command:
+```
+heroku buildpacks:set https://github.com/ddollar/heroku-buildpack-multi
+```
