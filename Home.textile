@@ -34,6 +34,7 @@ h1. Commonly needed functionality
 * [[Attachment downloaded from a URL]]
 * [[Changing attachment :path]]
 * [[Video Thumbnails]]
+* [[Upgrade Imagemagick On Heroku]]
 
 h1. Processors
 
