@@ -10,12 +10,6 @@ has_attached_file :file, s3_permissions: :private,
 
 This adds the `x-amz-server-side-encryption` header upon upload by Paperclip, which [triggers encryption by amazon](http://docs.aws.amazon.com/AmazonS3/latest/dev/SSEUsingRESTAPI.html).
 
-> **Note:** Until [Pull Request #1398](https://github.com/thoughtbot/paperclip/pull/1398) is merged and released, the above does not work, and the header must be manually added:
-```
-has_attached_file :file, s3_permissions: :private,
-                         s3_headers: { "x-amz-server-side-encryption" => "AES256" }
-```
-
 _Keep in mind these options will have no effect if you use fog as your storage provider (even if you are using AWS as your fog provider). Check https://github.com/thoughtbot/paperclip/pull/1496 for more details._
 
 ### Client Side Encryption
