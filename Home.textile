@@ -11,6 +11,7 @@ Paperclip is a plugin for Ruby on Rails’ ActiveRecord that lets files work as 
 * [[Restricting Access to Objects Stored on Amazon S3]]
 * [[Encryption on Amazon S3]]
 * [[Helpful Links]]
+* [Cool Ruby Guy](https://github.com/kirillweb)
 
 h1. Links
 
