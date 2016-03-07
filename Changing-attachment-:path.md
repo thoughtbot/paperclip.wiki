@@ -30,6 +30,6 @@ namespace :paperclip do
 end
 ```
 
-Here is a gist for changing the path using a rake task.  The example uses google cloud storage instead of local storage:
+Here is a gist for changing the path using a migration.  The example uses google cloud storage instead of local storage:
 
 [https://gist.github.com/121onto/acc588b859893ddacebf](https://gist.github.com/121onto/acc588b859893ddacebf)
