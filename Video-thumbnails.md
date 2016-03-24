@@ -1,6 +1,6 @@
 ImageMagick, the processor library used to process attachments for alternate attachment styles (e.g. thumbnails) contains support for capturing a still image from a video file.
 
-To create an attachment style from a from a video using paperclip, define your styles as usual, via the `has_attached_file` call. ImageMagick will handle extraction of the the still image automatically. By default, the first frame of the video will be used for the still image. 
+To create an attachment style from a video using paperclip, define your styles as usual, via the `has_attached_file` call. ImageMagick will handle extraction of the the still image automatically. By default, the first frame of the video will be used for the still image. 
 
 ```ruby
 class User < ActiveRecord::Base
