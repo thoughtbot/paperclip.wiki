@@ -8,7 +8,7 @@ Use gems "aws-sdk-v1" and "paperclip"
 
 In development.rb:
 
-```
+```ruby
   config.paperclip_defaults = {
     :storage => :s3,
     :s3_host_name => 'REMOVE_THIS_LINE_IF_UNNECESSARY',
@@ -18,7 +18,7 @@ In development.rb:
 
 In production.rb:
 
-```
+```ruby
   config.paperclip_defaults = {
     :storage => :s3,
     :s3_host_name => 'REMOVE_THIS_LINE_IF_UNNECESSARY',
@@ -28,7 +28,7 @@ In production.rb:
 
 In aws.yml (automatically loaded by aws-sdk):
 
-```
+```yaml
 development:
   access_key_id: AWS_ACCESS_KEY_ID
   secret_access_key: AWS_SECRET_KEY_ID
