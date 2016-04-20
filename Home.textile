@@ -43,6 +43,7 @@ h1. Processors
 h1. Storage
 
 * "paperclip-azure":/supportify/paperclip-azure store paperclip files in a Microsoft Azure Blob.
+* "paperclip-cloudinary":/GoGoCarl/paperclip-cloudinary store Paperclip-managed assets with Cloudinary.
 
 h1. Model Name Restrictions
 
