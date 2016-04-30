@@ -27,6 +27,8 @@ Paperclip::Attachment.default_options.update({
   hash_secret: Rails.application.secrets.secret_key_base
 })
 ```
+This ```path``` depends on ```ruby :path=>":rails_root/public:url" ``` , as specified in the default_options. 
+
 Adding the `:hash` interpolation to the path patters injects a hash generated from the `:hash_secret` and `:hash_data` options.
 
 Generate a `:hash_secret` using `SecureRandom.base64(128)` from a rails console to generate a relatively secure random string.
