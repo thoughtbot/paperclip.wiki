@@ -23,8 +23,8 @@ Add an initializer to modify this behavior:
 # config/initializers/paperclip_defaults.rb
 
 Paperclip::Attachment.default_options.update({
-  :path => ":class/:attachment/:hash/:style.:extension",
-  :hash_secret => ENV[RANDOM_SECRET]
+  url: "/system/:class/:attachment/:id_partition/:style/:hash.:extension",
+  hash_secret: Rails.application.secrets.secret_key_base
 })
 ```
 Adding the `:hash` interpolation to the path patters injects a hash generated from the `:hash_secret` and `:hash_data` options.
