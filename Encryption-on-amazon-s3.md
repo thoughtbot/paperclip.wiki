@@ -5,7 +5,7 @@ Add the `s3_server_side_encryption` option to enable server side encryption by A
 
 ```ruby
 has_attached_file :file, s3_permissions: :private,
-                         s3_server_side_encryption: :aes256
+                         s3_server_side_encryption: "AES256"
 ```
 
 This adds the `x-amz-server-side-encryption` header upon upload by Paperclip, which [triggers encryption by amazon](http://docs.aws.amazon.com/AmazonS3/latest/dev/SSEUsingRESTAPI.html).
