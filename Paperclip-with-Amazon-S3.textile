@@ -41,4 +41,25 @@ production:
 You may need to state the s3 host_name if other than US standard:
 "http://rubydoc.info/gems/paperclip/Paperclip/Storage/S3#s3_protocol-instance_method":http://rubydoc.info/gems/paperclip/Paperclip/Storage/S3#s3_protocol-instance_method
 
-If you are seeing "Access Denied" errors, make sure your user account has an "Access Policy" set in the "IAM Console":https://console.aws.amazon.com/iam/#home. This can be achieved either by adding your user to a group with a policy attached or by attaching a policy directly to your user.
+h2. AWS Permissions
+
+The access key and secret can be obtained from AWS when you create an IAM user. You will need to add a policy to the bucket as well, so the user has appropriate permissions. Here is a template you can use:
+
+```json
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "",
+      "Effect": "Allow",
+      "Principal": {
+      "AWS": "(user-ARN)"
+    },
+      "Action": "s3:*",
+      "Resource": "arn:aws:s3:::(bucket-name)/*"
+    }
+  ]
+}
+```
+
+The users ARN can be obtained from the IAM console.
