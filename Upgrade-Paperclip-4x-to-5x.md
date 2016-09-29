@@ -10,3 +10,5 @@ changes:
   `public-read`.
 
 For a walkthrough of upgrading from 4 to 5 and aws-sdk >= 2.0.0, watch http://rubythursday.com/episodes/ruby-snack-27-upgrade-paperclip-and-aws-sdk-in-prep-for-rails-5
+
+For those using Paperclip with `:s3_server_side_encryption`: Note that AWS no longer accepts `:aes256` as an encryption value and will raise `Aws::S3::Errors::InvalidArgument` with the message `The encryption method specified is not supported`. The value should instead be "AES256".
