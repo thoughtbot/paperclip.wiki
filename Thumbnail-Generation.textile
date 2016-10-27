@@ -61,6 +61,8 @@ Here's an example on how to apply these flags to your thumbnails:
 
 h2. Generating/regenerating your thumbnails
 
+*Note:* regenerating only one of several defined styles as described in some of the examples below will lead to broken paths/urls for all other styles if you have @:hash@ in your @paperclip_defaults[:path]@ and @:updated_at@ in your @paperclip_defaults[:hash_data]@ (and you have by default). Don't do this unless you really know what you're doing.
+
 You can (re)generate your thumbnails <em>en masse</em> with Paperclip's rake tasks. Using our example class above:
 
 ```sh
