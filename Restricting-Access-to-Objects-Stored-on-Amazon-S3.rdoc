@@ -1,5 +1,5 @@
 == How permissions work by default.
-By default paperclip sets permissions for all AS3 uploads as <tt>:public_read</tt>. This means your files are totally wide open (i.e. they can be accessed by anyone simply by pasting the AS3 url into the browser).
+By default paperclip sets permissions for all AS3 uploads as <tt>:public_read</tt> ('public-read' in v5.0+). This means your files are totally wide open (i.e. they can be accessed by anyone simply by pasting the AS3 url into the browser).
 
 == What if you need to restrict access?
 Restricting access can seem a bit tricky since Amazon – rather than your app – is serving the assets. It's a three step process:
