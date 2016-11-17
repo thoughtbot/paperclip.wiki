@@ -16,6 +16,8 @@ Restricting access can seem a bit tricky since Amazon â€“ rather than your app â
 
 At this point, any uploaded <tt>annual_reports</tt> should be inaccessible.
 
+<em>Note: If you are using fog as your provider, you cannot have per-model or per-style permissions</em>
+
 === 2. Create a download action in your controller:
 
 ```ruby
