@@ -18,6 +18,8 @@ Then, when you call `@article.image.url`, you'll get `"/public/missing/awesome_c
 
 ## Interpolating access tokens
 
+Note that in Rails 5+, you can do this with the [`has_secure_token` helper](http://api.rubyonrails.org/classes/ActiveRecord/SecureToken/ClassMethods.html) that comes with `ActiveRecord::Base`. Instead of rolling your own token generation method, you can simply add `has_secure_token :access_token` to any model that has a Paperclip attachment. You still have to add the interpolation to access the `access_token` column.
+
 I assume that you want to use random `access_token` in path and it is saved in database.
 
 ### define attachment
