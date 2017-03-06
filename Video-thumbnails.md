@@ -6,7 +6,7 @@ To create an attachment style from a video using paperclip, define your styles a
 class User < ActiveRecord::Base
   # Paperclip
   has_attached_file :media,
-    :styles => {:thumb => "400x400#"}
+    :styles => {:thumb => ["400x400#", :jpg]}
 end
 ```
 
