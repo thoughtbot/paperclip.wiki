@@ -1,3 +1,9 @@
+# Gem
+
+See https://github.com/teeparham/paperclip-meta
+
+# DIY
+
 The best way of storing image dimensions is to calculate them upon creating a file. In this case, we serialize image width and height into one field in the table: dimensions.
 
 **Asset.rb**
