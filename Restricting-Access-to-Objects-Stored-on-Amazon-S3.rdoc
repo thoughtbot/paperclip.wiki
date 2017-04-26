@@ -34,7 +34,7 @@ Assuming you've set things up correctly (don't forget about routing), you can no
 
 === 3. Setup authorization for the download action
 
-Not worth going into details here. But most solutions would involve some kind of <tt>before_filter</tt> which checks if the current user is allowed to download the file in question. If your authorization requirements are at all complicated I would suggest checking out {CanCan}[https://github.com/ryanb/cancan].
+Not worth going into details here. But most solutions would involve some kind of <tt>before_filter</tt> which checks if the current user is allowed to download the file in question. If your authorization requirements are at all complicated I would suggest checking out {CanCanCan}[https://github.com/CanCanCommunity/cancancan].
 
 == Other helpful links
 * http://stackoverflow.com/questions/3897837/rails-3-paper-clip-s3-howto-store-for-an-instance-and-protect-access
