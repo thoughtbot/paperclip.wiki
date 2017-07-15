@@ -21,10 +21,13 @@ In production.rb:
 ```ruby
   config.paperclip_defaults = {
     :storage => :s3,
+    :preserve_files => true,
     :s3_host_name => 'REMOVE_THIS_LINE_IF_UNNECESSARY',
     :bucket => 'S3_BUCKET_NAME'
   }
 ```
+
+*Note*: @:preserve_files@ is strongly recommended in production configurations to avoid file loss as described in "issue 1929":https://github.com/thoughtbot/paperclip/issues/1929 .
 
 In aws.yml (automatically loaded by aws-sdk):
 
