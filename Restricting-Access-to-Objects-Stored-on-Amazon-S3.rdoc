@@ -4,15 +4,32 @@ By default paperclip sets permissions for all AS3 uploads as <tt>:public_read</t
 == What if you need to restrict access?
 Restricting access can seem a bit tricky since Amazon – rather than your app – is serving the assets. It's a three step process:
 
-=== 1. Set <tt>:s3_permissions</tt> to <tt>:private</tt> in your paperclip model:
-
-```ruby
-  has_attached_file :annual_report,
-   :storage => :s3,
-   :s3_credentials => "#{Rails.root}/config/s3.yml",
-   :s3_permissions => :private,
-   :path => "photos/:id/:filename"
-```
+=== 1. Configure your paperclip model to have private S3 upload
+- S3 storage
+    ```ruby
+      has_attached_file :annual_report,
+       :storage => :s3,
+       :s3_credentials => "#{Rails.root}/config/s3.yml",
+       :s3_permissions => :private,
+       :path => "photos/:id/:filename"
+    ```
+- FOG storage
+    ```ruby
+    has_attached_file :lib, 
+      storage: :fog,
+      fog_credentials: {
+        provider: 'AWS',
+        aws_access_key_id: Rails.application.secrets.aws_access_key,
+        aws_secret_access_key: Rails.application.secrets.aws_secret_access_key,
+        region: 'region',
+        scheme: 'https'
+      },
+      fog_directory: 'bucket_name',
+      fog_options: { multipart_chunk_size: 10.megabytes },
+      fog_host: nil,
+      fog_public: false,
+      path: "photos/:id/:filename"
+    ```
 
 At this point, any uploaded <tt>annual_reports</tt> should be inaccessible.
 
