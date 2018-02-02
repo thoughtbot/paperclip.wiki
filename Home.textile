@@ -39,6 +39,7 @@ h1. Commonly needed functionality
 h1. Processors
 
 * "paperclip-optimizer":/janfoeh/paperclip-optimizer minify uploaded images
+* "paperclip-compression":/emrekutlu/paperclip-compression JPEG and PNG compression processor
 
 h1. Storage
 
