@@ -19,3 +19,4 @@ class User < ActiveRecord::Base
 end
 ```
 
+For this to work, make sure that you've registered the URI adapter, which is _not_ registered by default. Enable it by adding `Paperclip::UriAdapter.register` to `config/initializers/paperclip.rb`. Further details are in the [IO Adapters](https://github.com/thoughtbot/paperclip#io-adapters) section of the README.
