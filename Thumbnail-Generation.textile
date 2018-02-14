@@ -102,6 +102,8 @@ end
 
 h2. Prevent thumbnail generation for invalid uploads
 
+(Recent versions of Paperclip do this by default without the following code)
+
 If you upload a file that is too large or otherwise doesn't fit the requirements, paperclip still processes all styles during assignment before the model object is recognized as invalid during @#save@. This can be a huge waste of time if you're working with big files and/or many styles.
 
 You can use a @before_post_process@ filter to avoid post processing. For example, if your attribute is named @image@, and you have a restriction on the file size, the filter could look like this:
