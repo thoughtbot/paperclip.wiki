@@ -5,3 +5,10 @@ Paperclip will automatically add a timestamp, based on the <code>updated_at</cod
 <code>	
 <%= image_tag @image.source.url(:large, false) %>
 </code>
+
+or you can disable it at global level (initializers or config/environments/*)
+<pre><code>Paperclip::Attachment.default_options.update({
+  ...
+  use_timestamp:  false
+})
+</code></pre>
