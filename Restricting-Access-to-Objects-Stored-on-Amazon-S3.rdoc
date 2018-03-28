@@ -55,5 +55,5 @@ Not worth going into details here. But most solutions would involve some kind of
 
 == Other helpful links
 * http://stackoverflow.com/questions/3897837/rails-3-paper-clip-s3-howto-store-for-an-instance-and-protect-access
-* http://thewebfellas.com/blog/2009/8/29/protecting-your-paperclip-downloads
+* https://thewebfellas.com/blog/protecting-your-paperclip-downloads
 * http://metaskills.net/2009/11/23/authenticated-s3-gets-for-private-objects-using-paperclip/
