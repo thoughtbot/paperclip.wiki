@@ -4,7 +4,7 @@ see also "https://devcenter.heroku.com/articles/paperclip-s3":https://devcenter.
 
 "http://rubydoc.info/gems/paperclip/Paperclip/Storage/S3":http://rubydoc.info/gems/paperclip/Paperclip/Storage/S3
 
-Use gems "aws-sdk" and "paperclip"
+Use gems "aws-sdk-s3" and "paperclip"
 
 In development.rb:
 
