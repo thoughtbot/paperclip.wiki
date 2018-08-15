@@ -3,7 +3,7 @@ h2. Removing Timestamps
 Paperclip will automatically add a timestamp, based on the <code>updated_at</code> property of the attachment, to the end of urls in an effort to ease caching. This isn't always what you want, though. To remove this, pass "false" as the second argument to #url, and the url will be generated without the timestamp.
 
 <code>	
-<%= image_tag @image.source.url(:large, false) %>
+<%= image_tag @image.source.url(:large, timestamp: false) %>
 </code>
 
 or you can disable it at global level (initializers or config/environments/*)
