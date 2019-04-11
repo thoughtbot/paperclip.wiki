@@ -80,6 +80,8 @@ rake paperclip:refresh CLASS=User
 and to refresh only missing styles:
 a list of styles will be defined or updated in a file "/public/system/paperclip_attachments.yml"
 
+*WARNING:* if something goes wrong, this can delete _non-missing style variants_ from S3. Duplicate S3 images before refreshing missing styles (see above).
+
 ```sh
 rake paperclip:refresh:missing_styles
 ```
