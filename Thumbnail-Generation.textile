@@ -63,7 +63,7 @@ h2. Generating/regenerating your thumbnails
 
 *Note:* regenerating only one of several defined styles as described in some of the examples below will lead to broken paths/urls for all other styles if you have @:hash@ in your @paperclip_defaults[:path]@ and @:updated_at@ in your @paperclip_defaults[:hash_data]@ (and you have by default). Don't do this unless you really know what you're doing.
 
-*WARNING:* if your destination is S3, Paperclip will copy the original file to your local system _and write it back after processing *even if there are errors*_. This means that if the file copies incorrectly, your original file on S3 could go to 0kb just by regenerating. Back up your images before regenerating (S3 has a copy/paste feature that enables you to copy entire "directories" between buckets, so this is simple).
+*WARNING: regeneration is broken on S3 and will truncate your original images*. If you want to reprocess and your images are on S3, use "this PR":https://github.com/thoughtbot/paperclip/pull/2637. In any case, back up your images before regenerating (S3 has a copy/paste feature that enables you to copy entire "directories" between buckets, so this is simple).
 
 You can (re)generate your thumbnails <em>en masse</em> with Paperclip's rake tasks. Using our example class above:
 
