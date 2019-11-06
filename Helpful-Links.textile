@@ -21,7 +21,7 @@ What follows is a collection of blog posts, tutorials, and other helpful links a
 * "Combine Mongoid, Resque and Paperclip":https://github.com/kellym/mongoid_paperclip_queue to queue attachment processing in the background on Mongoid models.
 * "Identify paperclip attachment files that are not attached to any record":https://gist.github.com/1276437
 * "Changing Paperclip’s Directory Structure":https://web.archive.org/web/20150423102709/http://spectator.in/2012/02/15/changing-paperclips-directory-structure/
-* "Normalizing Paperclip’s Filenames":http://spectator.in/2012/02/15/normalizing-paperclips-filenames/
+* "Normalizing Paperclip’s Filenames":https://web.archive.org/web/20150512135826/http://spectator.in/2012/02/15/normalizing-paperclips-filenames/
 * "SFTP Storage gem":https://github.com/spectator/paperclip-sftp
 * "FTP Storage gem":https://github.com/xing/paperclip-storage-ftp
 * "Tutorial. Amazon S3 configuration for Rails and paperclip":http://drails.com/en/articles/2-amazon-s3-configuration-for-rails-and-paperclip
