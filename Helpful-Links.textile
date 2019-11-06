@@ -17,10 +17,10 @@ What follows is a collection of blog posts, tutorials, and other helpful links a
 * "Paperclip processor to generate MP3 from WAV files":https://github.com/moonflash/wav-mp3-demo
 * "Paperclip processor to generate waveform images from audio files":https://github.com/atd/paperclip_waveform
 * "Storing paperclip attachments as CouchDB attachments":http://forrst.com/posts/Storing_paperclip_attachments_as_CouchDB_attachm-1bQ
-* "Delayed processing of attachements":https://github.com/jrgifford/delayed_paperclip using delayed_job, resque or roll your own.
+* "Delayed processing of attachments":https://github.com/jrgifford/delayed_paperclip using delayed_job, resque or roll your own.
 * "Combine Mongoid, Resque and Paperclip":https://github.com/kellym/mongoid_paperclip_queue to queue attachment processing in the background on Mongoid models.
 * "Identify paperclip attachment files that are not attached to any record":https://gist.github.com/1276437
-* "Changing Paperclip’s Directory Structure":http://spectator.in/2012/02/15/changing-paperclips-directory-structure/
+* "Changing Paperclip’s Directory Structure":https://web.archive.org/web/20150423102709/http://spectator.in/2012/02/15/changing-paperclips-directory-structure/
 * "Normalizing Paperclip’s Filenames":http://spectator.in/2012/02/15/normalizing-paperclips-filenames/
 * "SFTP Storage gem":https://github.com/spectator/paperclip-sftp
 * "FTP Storage gem":https://github.com/xing/paperclip-storage-ftp
