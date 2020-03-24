@@ -1,1 +1,0 @@
-![SUPERSTAR!](https://github.com/unicorn.png)
